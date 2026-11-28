@@ -123,17 +123,7 @@ jobs:
           EOF
 
       
-      - name: Configurar Android no Godot
-        run: |
-          mkdir -p "$HOME/.config/godot"
-          cat > "$HOME/.config/godot/editor_settings-3.tres" <<EOF
-          [gd_resource type="EditorSettings" format=2]
-
-          [resource]
-          export/android/adb = "$ANDROID_HOME/platform-tools/adb"
-          export/android/jarsigner = "$JAVA_HOME/bin/jarsigner"
-          export/android/debug_keystore = "$HOME/.android/debug.keystore"
-          EOF
+      
 
 
       - name: Gerar APK
